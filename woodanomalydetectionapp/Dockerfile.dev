@@ -1,5 +1,5 @@
 # Geliştirme için node imajı
-FROM node:18
+FROM node:22
 
 # Uygulama dizinine geç
 WORKDIR /app
